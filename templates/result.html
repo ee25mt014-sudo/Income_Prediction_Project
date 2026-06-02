@@ -1,0 +1,20 @@
+<head> <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css')}}">
+</head>
+<style> h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 50%;
+    color: #7600bc;
+    font-size:60;
+    }
+    </style>
+{% block content %}   
+     <!doctype html>
+        <html>
+        <body>
+            <h1> {{ prediction }}</h1>
+        </body>
+        </html>
+{% endblock %}
